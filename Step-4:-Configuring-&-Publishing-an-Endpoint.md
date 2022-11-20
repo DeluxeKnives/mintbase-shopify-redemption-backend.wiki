@@ -44,4 +44,7 @@ To deploy with AWS, you will have to create an [AWS account](https://aws.amazon.
 
 **Troubleshooting:**
 - **IMPORTANT:** in the third step, explained at the [7:28 timestamp](https://youtu.be/wQcSql62zRo?t=448), you likely want to delete the 405 redirection based on the request method. This blocks the preflight requests, which have `OPTIONS` request methods. You can also add `OPTIONS` to the if condition.
-- If you get stuck with SSH for Amazon, [here is an additional helpful video](https://www.youtube.com/watch?v=yrqp7AC7JiQ) (by Open Source for Geeks)
+- If you get stuck with SSH for Amazon, [here is an additional helpful video](https://www.youtube.com/watch?v=yrqp7AC7JiQ) (by Open Source for Geeks).  
+
+
+That's it for the deployment. Checkout the [API endpoints page](https://github.com/DeluxeKnives/mintbase-shopify-redemption-backend/wiki/Backend-Endpoints) to see how you can use this backend in your frontend.
