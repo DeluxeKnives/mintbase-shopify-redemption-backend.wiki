@@ -22,6 +22,13 @@ DATABASE_URL=<THE CONNECTION URL THAT YOU GOT IN STEP 3>
 SESSION_SECRET=<GENERATE A RANDOM STRING OF LETTERS, NUMBERS, AND SYMBOLS FOR THIS>
 ```
 
-### Running
+### Running Locally
+Running the repository locally is a good way to see if things are working right. To start, run this command in the root directory:
+```
+npm start
+```
+
+You should see something like the following in the console:
+![Console logs from starting](https://cdn.discordapp.com/attachments/617838827980980225/1043991551870767114/Screenshot_2022-11-20_at_2.49.33_PM.png)
 
 ### Using AWS for Production Deployment
