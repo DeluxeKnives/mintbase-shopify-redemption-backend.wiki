@@ -27,7 +27,7 @@ Search for "Discount" to find the first four. They are necessary to create new d
 Just search for "read_products" for the last API scope. This scope is required so that the system knows how much to discount for each digital twin.
 ![Search for read_products for API Scope](https://cdn.discordapp.com/attachments/617838827980980225/1043718237029937163/Screenshot_2022-11-19_at_8.43.34_PM.png)
 
-### Getting the Access Key
+### Getting the Access Key And Shop ID
 This is the most important part: getting the access key so that the backend works. You need to install your app so that you can get your API token.
 
 1. Click Install app.
