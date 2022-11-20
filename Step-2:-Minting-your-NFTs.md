@@ -14,6 +14,15 @@ You can view your Mintbase Store ID on the Mintbase website by going to Launchpa
 ![Mintbase Store ID](https://cdn.discordapp.com/attachments/617838827980980225/1043971415709335663/documentation.png)
 
 ### Requirements for Minting
+You can learn how to mint your products into NFTs in the [Mintbase documentation](). But before you do that, there is an important requirement for each product that you mint.  
+
+In the extra section of the NFT's metadata, you **must** include the Shopify productID of the product that is representative of the object. This must be called `shopify_productId` for the backend to understand. If this was done incorrectly, you will have to wait for a future release to allow for modifications.
+![Add shopify_productId to Metadata](https://cdn.discordapp.com/attachments/617838827980980225/1043974332424130591/Screenshot_2022-11-20_at_1.41.06_PM.png)
+
+If you don't know where to get the Shopify product ID, you can get it in the URL of the relevant product page in the Shopify admin interface.
+
+Some suggestions for minting include:
+* Including 
 
 You gotta put in the shopify_productId
 
