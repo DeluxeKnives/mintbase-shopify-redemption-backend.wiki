@@ -28,4 +28,16 @@ Just search for "read_products" for the last API scope. This scope is required s
 ![Search for read_products for API Scope](https://cdn.discordapp.com/attachments/617838827980980225/1043718237029937163/Screenshot_2022-11-19_at_8.43.34_PM.png)
 
 ### Getting the Access Key
-put it in the .env file 😄 
+This is the most important part: getting the access key so that the backend works. You need to install your app so that you can get your API token.
+
+1. Click Install app.
+2. In the modal window, click Install app.
+3. Get the access token. **COPY IT AND SAVE IT SOMEWHERE SAFE, YOU CAN ONLY SEE IT ONCE!**
+
+Ok, now that you have the access key with the correct API scopes, there's only one last piece of information you need from Shopify: the Shopify shop ID. You can easily get it by looking at the URL of your store's admin page:
+
+![Shopify Admin URL](https://cdn.discordapp.com/attachments/617838827980980225/1043745904068403200/Screenshot_2022-11-19_at_8.53.51_PM.png)
+
+In this example, the Shopify shop ID was `deluxeknives.myshopify.com`.
+
+After you have both the Shopify shop ID and the access key safely copied and stored in a file for later use, you can move on to the next step.
