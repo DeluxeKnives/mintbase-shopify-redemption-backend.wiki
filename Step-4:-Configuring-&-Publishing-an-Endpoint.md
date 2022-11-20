@@ -31,4 +31,17 @@ npm start
 You should see something like the following in the console:
 ![Console logs from starting](https://cdn.discordapp.com/attachments/617838827980980225/1043991551870767114/Screenshot_2022-11-20_at_2.49.33_PM.png)
 
+By default, port 8080 of localhost is where the API can be accessed.
+
 ### Using AWS for Production Deployment
+If you're technically inclined, you can deploy with any server you like. This is just a guideline on a possible way of doing it.  
+
+To deploy with AWS, you will have to create an [AWS account](https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/). Then, you will want to set up a container. Here’s a good series of videos by Sam Meech-Ward and others on how to set it up. Will require some knowledge of Linux & AWS, and will be very difficult for non-technical issues.
+
+1. Set up the [node server](https://www.youtube.com/watch?v=oHAQ3TzUTro) (by Sam Meech-Ward)
+2. Set up [NGINX to configure ports for HTTP](https://www.youtube.com/watch?v=_EBARqreeao) (by Sam Meech-WardO
+3. Set up [SSL Encryption with NGINX](https://www.youtube.com/watch?v=wQcSql62zRo) (by SecureRandom)
+
+**Troubleshooting:**
+- **IMPORTANT:** in the third step, explained at the [7:28 timestamp](https://youtu.be/wQcSql62zRo?t=448), you likely want to delete the 405 redirection based on the request method. This blocks the preflight requests, which have `OPTIONS` request methods. You can also add `OPTIONS` to the if condition.
+- If you get stuck with SSH for Amazon, [here is an additional helpful video](https://www.youtube.com/watch?v=yrqp7AC7JiQ) (by Open Source for Geeks)
