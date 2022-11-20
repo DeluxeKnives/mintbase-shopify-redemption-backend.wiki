@@ -15,5 +15,5 @@ Then, you'll want to make sure that you've selected "Node" as the driver. Copy t
 
 ![Get connection part 1](https://cdn.discordapp.com/attachments/617838827980980225/1043982185541140520/create_mongodb_2.png)
 
-This connection link is all you'll need in this step. Feel free to move on to the next step.
+This connection link is all you'll need in this step. Feel free to move on to the [next step](https://github.com/DeluxeKnives/mintbase-shopify-redemption-backend/wiki/Step-4:-Configuring-&-Publishing-an-Endpoint).
 
