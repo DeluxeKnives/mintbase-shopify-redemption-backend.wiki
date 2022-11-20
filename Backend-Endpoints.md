@@ -23,3 +23,18 @@ Returns an object. `nonce` is the nonce to sign and `id` is the ID of the nonce 
 ```
 
 ### POST /redemption/redeemMirror
+Requires a body object in a JSON format with the following values:
+- `nonceId`: the ID of the nonce object returned by /redemption/getNonce/:account.
+- `nftID`: the ID of the NFT to redeem that the user owns.
+- `accountID`: the name of a NEAR account that owns the NFT with ID `nftID`.
+- `password`: a signed message. Should be signed by the NEAR account of `accountID`, where the message value is the `nonce` value returned by /redemption/getNonce/:account.  
+
+Redeems an NFT for a Shopify discount code. Must have a signed message of a previously requested nonce from an account that owns the NFT with the ID specified. If already redeemed, the redemption code will be returned (still needs to be authenticated with a message). Returns an object:  
+```javascript
+{
+  redemptionCode: string,
+  checkoutLink: string
+}
+```
+
+The `redemptionCode` is the Shopify discount code. The `checkoutLink` is a link that will automatically direct the user to a Shopify checkout page with the NFT's relevant product & discount already applied.
