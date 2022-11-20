@@ -40,4 +40,4 @@ Ok, now that you have the access key with the correct API scopes, there's only o
 
 In this example, the Shopify shop ID was `deluxeknives.myshopify.com`.
 
-After you have both the Shopify shop ID and the access key safely copied and stored in a file for later use, you can move on to the next step.
+After you have both the Shopify shop ID and the access key safely copied and stored in a file for later use, you can move on to the [next step](https://github.com/DeluxeKnives/mintbase-shopify-redemption-backend/wiki/Step-2:-Minting-your-NFTs).
