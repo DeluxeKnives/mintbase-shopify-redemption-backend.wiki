@@ -1,4 +1,4 @@
-This is a list of all of the endpoints that can be accessed.
+This is a list of all of the endpoints that can be accessed. Refer to [this frontend](https://github.com/DeluxeKnives/dk-frontend) for examples on how it can be used.
 
 ### GET /redemption/check/:nftID
 - `nftID`: the ID of an NFT in the Mintbase store.  
