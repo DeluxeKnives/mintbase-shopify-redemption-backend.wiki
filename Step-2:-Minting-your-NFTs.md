@@ -20,9 +20,9 @@ In the extra section of the NFT's metadata, you **must** include the Shopify pro
 ![Add shopify_productId to Metadata](https://cdn.discordapp.com/attachments/617838827980980225/1043974332424130591/Screenshot_2022-11-20_at_1.41.06_PM.png)
 
 If you don't know where to get the Shopify product ID, you can get it in the URL of the relevant product page in the Shopify admin interface.
+![Find Shopify Product ID](https://cdn.discordapp.com/attachments/617838827980980225/1043976396650848366/shopify_product_id.png)
 
-Some suggestions for minting include:
-* Including 
-
-You gotta put in the shopify_productId
-
+Some suggestions for minting your digital twin NFT include:
+* Including a "type" in the Metadata to categorize the product.
+* Including a 3D model of the object so that it can be used in future Metaverse integrations.
+* Adding the link to the Shopify product as the "Website" value of the NFT.
