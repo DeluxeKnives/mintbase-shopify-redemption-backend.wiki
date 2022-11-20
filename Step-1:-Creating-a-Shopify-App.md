@@ -17,3 +17,15 @@ To create a custom Shopify app, you will have to follow parts of [this guide pro
 3. Click Create a custom app.
 4. In the modal window, enter the App name and select an App developer. The app developer can be the store owner, or any staff or collaborator account with the Develop apps permission.
 5. Click Create app.
+
+### Giving the Correct API Scopes
+As of the current state, there are only five scopes that the backend needs: `write_discounts, read_discounts, write_price_rules, read_price_rules, read_products`.  
+
+Search for "Discount" to find the first four. They are necessary to create new discounts for your NFT purchasers.
+![Search Discount for API Scopes](https://cdn.discordapp.com/attachments/617838827980980225/1043717684472320030/Screenshot_2022-11-19_at_8.41.21_PM.png)
+
+Just search for "read_products" for the last API scope. This scope is required so that the system knows how much to discount for each digital twin.
+![Search for read_products for API Scope](https://cdn.discordapp.com/attachments/617838827980980225/1043718237029937163/Screenshot_2022-11-19_at_8.43.34_PM.png)
+
+### Getting the Access Key
+put it in the .env file 😄 
