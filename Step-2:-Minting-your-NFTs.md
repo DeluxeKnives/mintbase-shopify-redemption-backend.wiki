@@ -26,3 +26,5 @@ Some suggestions for minting your digital twin NFT include:
 * Including a "type" in the Metadata to categorize the product.
 * Including a 3D model of the object so that it can be used in future Metaverse integrations.
 * Adding the link to the Shopify product as the "Website" value of the NFT.
+
+Now it's time to set up MongoDB. Move on to the [next step](https://github.com/DeluxeKnives/mintbase-shopify-redemption-backend/wiki/Step-3:-Setting-up-MongoDB).
